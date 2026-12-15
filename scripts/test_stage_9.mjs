@@ -13,11 +13,11 @@ import {
   rankChunksByBm25,
   searchByKeyword,
   chromaRecordToSearchResultItem,
-} from '../src/services/keywordSearchService.ts';
+} from '../src/services/keywordSearchService.ts'
 import {
   fuseResultsRrf,
   searchHybridChunks,
-} from '../src/services/hybridSearchService.ts';
+} from '../src/services/hybridSearchService.ts'
 import {
   scoreChunkCrossRelevance,
   calculateTermProximityScore,
